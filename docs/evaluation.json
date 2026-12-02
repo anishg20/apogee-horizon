@@ -1,0 +1,46 @@
+{
+  "protocol": {
+    "training_flights": 500,
+    "test_flights": 300,
+    "training_seed": 42,
+    "test_seed": 2026,
+    "test_nominal": 240,
+    "test_faults": 60
+  },
+  "regression": {
+    "mae_m": 10.74886228854707,
+    "rmse_m": 16.508063075465152,
+    "r2": 0.9516313311040447,
+    "mean_baseline_mae_m": 61.98535045794362
+  },
+  "anomaly": {
+    "precision": 0.7142857142857143,
+    "recall": 0.3333333333333333,
+    "f1": 0.45454545454545453,
+    "roc_auc": 0.8386805555555555,
+    "average_precision": 0.6372391145342636,
+    "confusion_matrix_tn_fp_fn_tp": [
+      232,
+      8,
+      40,
+      20
+    ]
+  },
+  "by_flight_type": {
+    "nominal": {
+      "count": 240,
+      "mae_m": 10.389496777977834,
+      "flag_rate": 0.03333333333333333
+    },
+    "early_burnout": {
+      "count": 30,
+      "mae_m": 11.82943901230175,
+      "flag_rate": 0.4666666666666667
+    },
+    "high_drag": {
+      "count": 30,
+      "mae_m": 12.543209649346256,
+      "flag_rate": 0.2
+    }
+  }
+}
